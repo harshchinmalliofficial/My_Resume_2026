@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowDownRight } from "@phosphor-icons/react/dist/ssr";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -26,9 +25,9 @@ export function Hero() {
             Engineering production-grade LLM applications, retrieval systems, and agentic workflows, with a focus on reliability, evaluation, and real-world constraints.
           </p>
           <div className="rise mt-7 flex flex-wrap gap-3" style={v(2)}>
-            <Link href="/#work" className="inline-flex items-center gap-2 whitespace-nowrap bg-accent px-5 py-3 font-medium text-accent-ink transition-transform hover:-translate-y-px active:translate-y-px">
+            <a href="#work" className="inline-flex items-center gap-2 whitespace-nowrap bg-accent px-5 py-3 font-medium text-accent-ink transition-transform hover:-translate-y-px active:translate-y-px">
               Explore My Work <ArrowDownRight size={18} />
-            </Link>
+            </a>
             <ResumeButton src={hasResume ? encodeURI(site.resumeFile) : null} fallbackHref="/#experience" />
           </div>
         </div>
